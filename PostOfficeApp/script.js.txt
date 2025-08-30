@@ -1,0 +1,11 @@
+document.getElementById('profile-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    // Handle form submission logic
+    alert("Profile Saved!");
+});
+
+document.getElementById('customer-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    // Handle customer form submission
+    alert("Customer Added!");
+});
